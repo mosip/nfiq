@@ -105,8 +105,8 @@
 
 		<!-- ── MOSIP (external — no kernel-bom) ─────────────────────────────── -->
 		<!-- SNAPSHOTs: resolved from Central Snapshots or installed locally with mvn install. -->
-		<kernel.core.version>1.4.1-SNAPSHOT</kernel.core.version>
-		<mosip.biometrics.util.version>1.4.1-SNAPSHOT</mosip.biometrics.util.version>
+		<kernel.core.version>1.4.0-SNAPSHOT</kernel.core.version>
+		<mosip.biometrics.util.version>1.4.0-SNAPSHOT</mosip.biometrics.util.version>
 
 		<!-- ── Third-party (latest GA on Maven Central) ─────────────────────── -->
 		<!-- Source: https://central.sonatype.com/artifact/com.github.jai-imageio/jai-imageio-jpeg2000 -->
